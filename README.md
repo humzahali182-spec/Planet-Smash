@@ -87,7 +87,12 @@
 - ✅ **شريط إرشادي** — "اسحب للتدوير • عجلة للتكبير • اضغط على الكوكب للقصف"
 - ✅ **تصميم متجاوب** — يعمل على الجوال
 
----
+---## 👨‍💻 المطور
+
+**humzahali182-spec**
+
+- 📧 البريد الإلكتروني: [humzahali182@gmail.com](mailto:humzahali182@gmail.com)
+- 🐙 GitHub: [@humzahali182-spec](https://github.com/humzahali182-spec)
 
 ## 🚀 التشغيل
 
